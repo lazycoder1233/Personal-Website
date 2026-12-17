@@ -105,7 +105,7 @@ function App() {
           <div className="hero-visual">
             <div className="portrait-frame">
               <div className="portrait-top"><span>PROFILE / 001</span><span>BB—26</span></div>
-              <img src="/profile.webp" alt="Portrait of Benedict Borja" className="portrait" />
+              <img src={`${import.meta.env.BASE_URL}profile.webp`} alt="Portrait of Benedict Borja" className="portrait" />
               <div className="portrait-caption"><span>BENEDICT R. BORJA</span><span>DEVELOPER IN PROGRESS ↗</span></div>
             </div>
             <div className="floating-note"><Sparkles size={15} /><span>Learning by<br />building.</span></div>
